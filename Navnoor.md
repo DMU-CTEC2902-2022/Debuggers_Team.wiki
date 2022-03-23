@@ -9,3 +9,6 @@ I have also managed to create the 3 Class under the models folder and Added scaf
 * Create the initial template
 * Makes Scratch Models to plan out the work
 * Followed the hand out till point 17 managing to code 3 models and add scaffolding   
+### Issues
+The only issues we had so far was uploading the work to GitHub as when we tried to push the work it wasn't showing up. However we managed to resolve this by reclosing application and commit all the code.
+Another Issue we have is that in the DataInitialiser we have red error on the code DropCreateDatabaseAlways<CoursesContext> we are still trying to resolve this currently.
