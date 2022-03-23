@@ -1,8 +1,9 @@
 # Navnoor
 
-Hi my role in the team is taken on as a developer making sure the code and the functionality of the web application runs.
-So far in my team I have created the base template and pushed it onto GitHub for everyone to get started off. I have discussed our plan with the team so we can get started and everyone understands their part of work.
-To get everyone started on the project I have created the 3 modules that we are going to be working of Courses, Module and Staff.
+Hi my role in the team is taken on as a **developer **making sure the code and the functionality of the web application runs.
+So far in my team I have created the base template and pushed it onto GitHub for everyone to get started off. 
+I have discussed our plan with the team so we can get started and everyone understands their part of work.
+To get everyone started on the project I have created the 3 modules that we are going to be working of Courses, Module and Staff, this also helps the System Analyst with creating the Diagrams.
 I have also managed to create the 3 Class under the models folder and Added scaffolding to all 3.
 
 ### Work done so far
