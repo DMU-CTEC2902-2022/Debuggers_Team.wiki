@@ -4,3 +4,8 @@ Hi my role in the team is taken on as a developer making sure the code and the f
 So far in my team I have created the base template and pushed it onto GitHub for everyone to get started off. I have discussed our plan with the team so we can get started and everyone understands their part of work.
 To get everyone started on the project I have created the 3 modules that we are going to be working of Courses, Module and Staff.
 I have also managed to create the 3 Class under the models folder and Added scaffolding to all 3.
+
+## Work done so far
+* Create the initial template
+* Makes Scratch Models to plan out the work
+* Followed the hand out till point 17 managing to code 3 models and add scaffolding   
